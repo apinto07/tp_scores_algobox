@@ -9,10 +9,13 @@
     <item code="200#declarationfonctions" algoitem="FONCTIONS_UTILISEES"/>
     <item code="100#declarationsvariables" algoitem="VARIABLES">
         <item code="1#NOMBRE#score" algoitem="score EST_DU_TYPE NOMBRE"/>
+        <item code="1#NOMBRE#points" algoitem="points EST_DU_TYPE NOMBRE"/>
     </item>
     <item code="101#debutalgo" algoitem="DEBUT_ALGORITHME">
         <item code="5#score#0#pasliste" algoitem="score PREND_LA_VALEUR 0"/>
-        <item code="5#score#score+10#pasliste" algoitem="score PREND_LA_VALEUR score+10"/>
+        <item code="4#Points gagnes : #0" algoitem="AFFICHER &quot;Points gagnes : &quot;"/>
+        <item code="2#points#pasliste" algoitem="LIRE points"/>
+        <item code="5#score#score+points#pasliste" algoitem="score PREND_LA_VALEUR score+points"/>
         <item code="4#Score : #0" algoitem="AFFICHER &quot;Score : &quot;"/>
         <item code="3#score#0#pasliste" algoitem="AFFICHER score"/>
     </item>
