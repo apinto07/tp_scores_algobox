@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description texte="" courant="AFFICHER score2"/>
+    <description texte="" courant="AFFICHER &quot;Egalite&quot;"/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2defaut="" F2lignes="" F2etat="inactif" F2para=""/>
@@ -33,6 +33,25 @@
         <item code="3#score1#0#pasliste" algoitem="AFFICHER score1"/>
         <item code="4#Joueur 2 : #0" algoitem="AFFICHER &quot;Joueur 2 : &quot;"/>
         <item code="3#score2#0#pasliste" algoitem="AFFICHER score2"/>
+        <item code="6#score1>score2" algoitem="SI (score1>score2) ALORS">
+            <item code="7#debutsi" algoitem="DEBUT_SI"/>
+            <item code="4#Le joueur 1 gagne#0" algoitem="AFFICHER &quot;Le joueur 1 gagne&quot;"/>
+            <item code="8#finsi" algoitem="FIN_SI"/>
+            <item code="9#sinon" algoitem="SINON">
+                <item code="10#debutsinon" algoitem="DEBUT_SINON"/>
+                <item code="6#score2>score1" algoitem="SI (score2>score1) ALORS">
+                    <item code="7#debutsi" algoitem="DEBUT_SI"/>
+                    <item code="4#Le joueur 2 gagne #0" algoitem="AFFICHER &quot;Le joueur 2 gagne &quot;"/>
+                    <item code="8#finsi" algoitem="FIN_SI"/>
+                    <item code="9#sinon" algoitem="SINON">
+                        <item code="10#debutsinon" algoitem="DEBUT_SINON"/>
+                        <item code="4#Egalite#0" algoitem="AFFICHER &quot;Egalite&quot;"/>
+                        <item code="11#finsinon" algoitem="FIN_SINON"/>
+                    </item>
+                </item>
+                <item code="11#finsinon" algoitem="FIN_SINON"/>
+            </item>
+        </item>
     </item>
     <item code="102#finalgo" algoitem="FIN_ALGORITHME"/>
 </Algo>
